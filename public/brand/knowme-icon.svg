@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs><clipPath id="c"><circle cx="200" cy="190" r="150"/></clipPath></defs>
+  <!-- speech bubble -->
+  <path d="M95 300 L70 372 L150 322 Z" fill="#FFC845"/>
+  <circle cx="200" cy="190" r="150" fill="#FFC845"/>
+  <g clip-path="url(#c)">
+    <!-- body -->
+    <path d="M85 400 C85 300 130 268 200 268 C270 268 315 300 315 400 Z" fill="#E8715A"/>
+    <path d="M178 268 L200 296 L222 268 Z" fill="#FFFBF0"/>
+    <!-- neck -->
+    <rect x="182" y="232" width="36" height="40" rx="10" fill="#EDB98E"/>
+  </g>
+  <!-- ears -->
+  <circle cx="132" cy="170" r="16" fill="#F3C29A"/>
+  <circle cx="268" cy="170" r="16" fill="#F3C29A"/>
+  <!-- head -->
+  <ellipse cx="200" cy="168" rx="70" ry="74" fill="#F6CBA3"/>
+  <!-- hair -->
+  <path d="M128 160 C122 102 160 80 204 82 C250 84 282 108 274 160 C262 132 240 120 214 122 C222 132 220 142 212 146 C206 130 186 122 168 126 C150 130 136 142 128 160 Z" fill="#1F3A5F"/>
+  <!-- eyes (happy) -->
+  <path d="M168 170 Q178 158 188 170" fill="none" stroke="#1F3A5F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M212 170 Q222 158 232 170" fill="none" stroke="#1F3A5F" stroke-width="7" stroke-linecap="round"/>
+  <!-- cheeks -->
+  <ellipse cx="160" cy="192" rx="12" ry="8" fill="#F29A86" opacity=".7"/>
+  <ellipse cx="240" cy="192" rx="12" ry="8" fill="#F29A86" opacity=".7"/>
+  <!-- smile -->
+  <path d="M182 196 Q200 216 218 196" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="5" stroke-linejoin="round"/>
+  <!-- hands + heart -->
+  <g transform="translate(200 318)">
+    <path d="M0 26 C-34 6 -44 -14 -34 -28 C-24 -42 -6 -36 0 -24 C6 -36 24 -42 34 -28 C44 -14 34 6 0 26 Z" fill="#FFFBF0" stroke="#1F3A5F" stroke-width="6" stroke-linejoin="round"/>
+    <ellipse cx="-40" cy="2" rx="15" ry="12" fill="#F6CBA3" stroke="#1F3A5F" stroke-width="4"/>
+    <ellipse cx="40" cy="2" rx="15" ry="12" fill="#F6CBA3" stroke="#1F3A5F" stroke-width="4"/>
+  </g>
+</svg>
